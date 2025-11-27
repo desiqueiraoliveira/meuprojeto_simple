@@ -1,0 +1,92 @@
+[
+  {
+    "id": "c1",
+    "title": "Introdu\u00e7\u00e3o ao Python",
+    "short": "Aprenda o b\u00e1sico de Python com exemplos simples.",
+    "thumb": "https://picsum.photos/seed/c1/400/250",
+    "lessons": [
+      {
+        "id": "c1-l1",
+        "title": "Instalando Python",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": "c1-l2",
+        "title": "Vari\u00e1veis e Tipos",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ]
+  },
+  {
+    "id": "c2",
+    "title": "HTML e CSS B\u00e1sico",
+    "short": "Crie p\u00e1ginas est\u00e1ticas modernas e responsivas.",
+    "thumb": "https://picsum.photos/seed/c2/400/250",
+    "lessons": [
+      {
+        "id": "c2-l1",
+        "title": "Estrutura HTML",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": "c2-l2",
+        "title": "Estilizando com CSS",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ]
+  },
+  {
+    "id": "c3",
+    "title": "JavaScript para iniciantes",
+    "short": "Interatividade no navegador com JS puro.",
+    "thumb": "https://picsum.photos/seed/c3/400/250",
+    "lessons": [
+      {
+        "id": "c3-l1",
+        "title": "Console e DOM",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": "c3-l2",
+        "title": "Eventos e Fun\u00e7\u00f5es",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ]
+  },
+  {
+    "id": "c4",
+    "title": "React (vis\u00e3o geral)",
+    "short": "Entenda os fundamentos do React (componentes e props).",
+    "thumb": "https://picsum.photos/seed/c4/400/250",
+    "lessons": [
+      {
+        "id": "c4-l1",
+        "title": "Componentes",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": "c4-l2",
+        "title": "Props e State",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ]
+  },
+  {
+    "id": "c5",
+    "title": "Git e GitHub",
+    "short": "Controle de vers\u00e3o b\u00e1sico para colaborar em projetos.",
+    "thumb": "https://picsum.photos/seed/c5/400/250",
+    "lessons": [
+      {
+        "id": "c5-l1",
+        "title": "git init e commit",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      },
+      {
+        "id": "c5-l2",
+        "title": "GitHub b\u00e1sico",
+        "video": "https://www.w3schools.com/html/mov_bbb.mp4"
+      }
+    ]
+  }
+]

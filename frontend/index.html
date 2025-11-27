@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sistema de Cursos - Projeto Simples</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>Sistema de Cursos</h1>
+    <div class="actions">
+      <button id="btn-area">Minha Área</button>
+      <button id="btn-login">Entrar / Registrar</button>
+    </div>
+  </header>
+  <main>
+    <section id="courses" class="grid"></section>
+  </main>
+
+  <!-- Player / course modal -->
+  <div id="course-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" id="close-modal">X</button>
+      <h2 id="modal-title"></h2>
+      <div id="lessons-list"></div>
+      <video id="video-player" controls width="100%">
+        <source id="video-src" src="" type="video/mp4">
+        Seu navegador não suporta vídeo.
+      </video>
+    </div>
+  </div>
+
+  <!-- Login/Register modal -->
+  <div id="auth-modal" class="modal hidden">
+    <div class="modal-content small">
+      <button class="close" id="close-auth">X</button>
+      <h3 id="auth-title">Entrar</h3>
+      <div id="auth-forms">
+        <div class="form" id="login-form">
+          <input id="login-username" placeholder="Usuário" />
+          <input id="login-password" type="password" placeholder="Senha" />
+          <button id="do-login">Entrar</button>
+          <p>Não tem conta? <a href="#" id="show-register">Registrar</a></p>
+          <div id="login-msg" class="msg"></div>
+        </div>
+        <div class="form hidden" id="register-form">
+          <input id="reg-username" placeholder="Usuário" />
+          <input id="reg-password" type="password" placeholder="Senha" />
+          <button id="do-register">Registrar</button>
+          <p>Já tem conta? <a href="#" id="show-login">Entrar</a></p>
+          <div id="reg-msg" class="msg"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Simple area page -->
+  <div id="area-modal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close" id="close-area">X</button>
+      <h2>Área do Aluno</h2>
+      <div id="area-content"></div>
+    </div>
+  </div>
+
+  <script>
+  const API = "http://127.0.0.1:5000/api";
+  </script>
+  <script src="js/app.js"></script>
+</body>
+</html>
